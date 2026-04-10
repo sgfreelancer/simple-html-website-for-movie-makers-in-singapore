@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Makers Singapore</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1497032628192-86f99bcd76bc') no-repeat center/cover;
+            color: #fff;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 40px;
+            background: rgba(0,0,0,0.6);
+            padding: 10px 20px;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .services, .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: #e50914;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Singapore Movie Makers</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Bringing Your Stories to Life</h2>
+</section>
+
+<section id="about" class="container">
+    <h2>About Us</h2>
+    <p>
+        We are professional movie makers in Singapore specializing in cinematic storytelling,
+        video production, and creative direction. From short films to commercial projects,
+        we turn ideas into visually stunning experiences.
+    </p>
+</section>
+
+<section id="services" class="container">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Film Production</h3>
+            <p>High-quality filming for movies, ads, and corporate videos.</p>
+        </div>
+        <div class="card">
+            <h3>Video Editing</h3>
+            <p>Professional editing with cinematic effects and storytelling.</p>
+        </div>
+        <div class="card">
+            <h3>Script Writing</h3>
+            <p>Creative scripts that bring your vision to life.</p>
+        </div>
+        <div class="card">
+            <h3>Drone शूट</h3>
+            <p>Stunning aerial cinematography for dynamic visuals.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="container">
+    <h2>Our Work</h2>
+    <div class="portfolio">
+        <div class="card">Short Film Project</div>
+        <div class="card">Commercial Ad</div>
+        <div class="card">Music Video</div>
+        <div class="card">Corporate Film</div>
+    </div>
+</section>
+
+<section id="contact" class="container">
+    <h2>Contact Us</h2>
+    <p>Email: info@moviemakers.sg</p>
+    <p>Phone: +65 9123 4567</p>
+    <a href="#" class="btn">Get a Quote</a>
+</section>
+
+<footer>
+    <p>© 2026 Singapore Movie Makers. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
